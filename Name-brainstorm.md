@@ -1,8 +1,18 @@
 **Top 4 to propose?**
-NPSP Household Import Prep Tool
-Household Formatter for NPSP Data Import
-NPSP Household Import Formatter
-NPSP Household Import Formatting Tool
+
+NPSP Household Import Prep Tool (NHIPT/HIPT)
+
+Householding Tool for NPSP Data Import
+
+NPSP Excel Household Formatter ("Good NEHF")
+
+Household Formatter for NPSP Data Import (HFFNDI)
+
+**Moved to second position:**
+NPSP Household Import Formatting Tool (NHIFT/HIFT)
+NPSP Household Import Formatter (NHIF)
+
+Other ideas:
 
 **Mentions Excel**
 Excel Household Formatter for NPSP Data Importer
@@ -10,7 +20,7 @@ NPSP Import Excel Formatter
 NPSP Household Formatter Excel Template
 NPSP Household Import Excel Formatter
 NPSP Household Formatter using Excel
-NPSP Excel Household Formatter
+Excel Householding Tool for NPSP Data Import
 
 **Starts with "Household/Householder"**
 Household Formatting Tool for the NPSP Data Importer
