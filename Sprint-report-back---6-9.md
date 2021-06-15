@@ -29,13 +29,13 @@ How can we poll the sprinters tomorrow about the name? Anyone have advice about 
 
 6/10 Slack Report Back form  
 ----------------------------  
-sprint project report backWORKFLOW 4:51 PM
-Project Report Back! submission from @Kathy Olney
-What project are you working on?
-Excel Formatter for NPSP Data Import
-What have you accomplished today?
-Worked on our elevator pitch, discussed strategies for marketing, whittled down our list of names
-What are your next steps?
-Complete documentation on github, post to our Hub group and network
-Any other details to share?
-Vote for a name for our tool - see Dodi's post above!
+sprint project report backWORKFLOW 4:51 PM 
+Project Report Back! submission from @Kathy Olney  
+What project are you working on?  
+Excel Formatter for NPSP Data Import  
+What have you accomplished today?  
+Worked on our elevator pitch, discussed strategies for marketing, whittled down our list of names  
+What are your next steps?  
+Complete documentation on github, post to our Hub group and network  
+Any other details to share?  
+Vote for a name for our tool - see Dodi's post above!  
